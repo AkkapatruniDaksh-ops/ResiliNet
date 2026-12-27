@@ -64,7 +64,9 @@ ${o.scripts || ''}
 app.get('/', (c) => c.html(`<!doctype html><html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>ResiliNet — Weather warnings for your town</title>
+<title>ResiliNet — Weather warnings for your town</title>
 <meta name="description" content="Live rain, storm, flood and wind warnings for any town in the world, in plain language. Get SMS or phone-call alerts.">
+<meta name="google-site-verification" content="MMXC0_7ZnrWSxdUOZCs1Bf-_RsOuu5sXf7P0Hkp5uq8" />
 <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
